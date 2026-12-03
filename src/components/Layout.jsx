@@ -35,7 +35,7 @@ export default function Layout() {
   return (
     <>
       <div className="demo-banner" role="note">
-        Global Tropical Cargos · Global Cargo &amp; Freight Portal · Real-time Tracking &amp; Fleet Operations
+        Global Parcel Route · Global Cargo &amp; Freight Portal · Real-time Tracking &amp; Fleet Operations
       </div>
       <Header key={`header-${pathname}`} />
       <Outlet />

@@ -2,7 +2,7 @@ import { db } from "./db.js";
 import { hashPassword } from "./auth.js";
 import { CITIES, createShipment, updateShipment } from "./shipments.js";
 
-const EMAIL = process.env.ADMIN_EMAIL || "admin@globaltropicalcargos.com";
+const EMAIL = process.env.ADMIN_EMAIL || "admin@globalparcelroute.com";
 const password = process.env.ADMIN_PASSWORD || "globaladmin123";
 
 // Set default admin credentials

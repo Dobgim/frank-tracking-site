@@ -161,4 +161,4 @@ app.use((error, req, res, next) => {
   res.status(500).json({ error: "Something went wrong." });
 });
 
-app.listen(PORT, "0.0.0.0", () => console.log(`PrimeLogisticsFlow server running on http://localhost:${PORT}`));
+app.listen(PORT, "0.0.0.0", () => console.log(`Global Parcel Route server running on http://localhost:${PORT}`));

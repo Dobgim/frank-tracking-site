@@ -1,4 +1,4 @@
-// Robust local storage fallback service for globaltropicalcargos.com
+// Robust local storage fallback service for globalparcelroute.com
 // Ensures Admin Dashboard and Live Tracking load and work 100% reliably
 // whether the Node backend is active or running on static hosting (GitHub Pages/Vercel/Netlify).
 

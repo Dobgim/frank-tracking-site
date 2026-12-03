@@ -23,7 +23,7 @@ export default function Hero() {
               Every Horizon
             </h1>
             <p className="hero-subtitle fade-up delay-2">
-              Global Tropical Cargos delivers world-class freight, shipping and supply chain solutions across
+              Global Parcel Route delivers world-class freight, shipping and supply chain solutions across
               North America, Europe, Asia and beyond — with precision and speed.
             </p>
             <div className="hero-address fade-up delay-2">

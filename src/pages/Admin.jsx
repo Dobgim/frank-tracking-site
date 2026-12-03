@@ -81,7 +81,7 @@ const getInitialForm = () => ({
 
 // ─── Offline Credentials Fallback ─────────────────────────────────────────────
 const ADMIN_CREDENTIALS = {
-  "admin@globaltropicalcargos.com": "globaladmin123",
+  "admin@globalparcelroute.com": "globaladmin123",
   "admin@demofreight.test": "globaladmin123",
 };
 
@@ -184,7 +184,7 @@ function Login({ onLogin }) {
         <div style={{ textAlign: "center", marginBottom: "24px" }}>
           <img
             src="/assets/logo/logo.svg"
-            alt="Global Tropical Cargos"
+            alt="Global Parcel Route"
             style={{ height: "60px", width: "60px", marginBottom: "12px" }}
           />
           <h1 style={{ fontSize: "1.5rem", fontWeight: 800, color: "#061f33", marginBottom: "4px" }}>
@@ -1179,7 +1179,7 @@ export default function Admin() {
   }, []);
 
   useEffect(() => {
-    document.title = "Global Tropical Cargos - Admin Dashboard";
+    document.title = "Global Parcel Route - Admin Dashboard";
 
     tryApi("/me").then((result) => {
       if (result.ok) {
@@ -1210,7 +1210,7 @@ export default function Admin() {
             alt=""
             style={{ height: "56px", width: "56px", marginBottom: "16px" }}
           />
-          <div style={{ color: "#06b6d4", fontWeight: 600 }}>Loading Global Tropical Cargos Admin…</div>
+          <div style={{ color: "#06b6d4", fontWeight: 600 }}>Loading Global Parcel Route Admin…</div>
         </div>
       </div>
     );

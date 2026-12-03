@@ -53,7 +53,7 @@ export default function Footer() {
                 {" "}
                 <img
                   src="/assets/logo/logo.svg"
-                  alt="Global Tropical Cargos"
+                  alt="Global Parcel Route"
                   className="footer-logo-img"
                   style={{ height: "64px", width: "64px" }}
                 />{" "}
@@ -183,7 +183,7 @@ export default function Footer() {
                 <div>
                   <div className="contact-label">Email</div>
                   <div className="contact-value">
-                    <a href="mailto:support@globaltropicalcargos.com">support@globaltropicalcargos.com</a>
+                    <a href="mailto:support@globalparcelroute.com">support@globalparcelroute.com</a>
                   </div>
                 </div>
               </div>
@@ -233,7 +233,7 @@ export default function Footer() {
               <div className="col-md-6">
                 <p className="copyright mb-0">
                   © <span id="year">{new Date().getFullYear()}</span>{" "}
-                  <Link to="/">Global Tropical Cargos</Link>. All rights reserved.
+                  <Link to="/">Global Parcel Route</Link>. All rights reserved.
                 </p>
               </div>
               <div className="col-md-6">

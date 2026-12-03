@@ -94,7 +94,7 @@ export async function ensureSchema(sql) {
       // Seed default admin if no admins exist
       const admins = await sql`SELECT COUNT(*) as cnt FROM admins`;
       if (Number(admins[0].cnt) === 0) {
-        const email = process.env.ADMIN_EMAIL || "admin@globaltropicalcargos.com";
+        const email = process.env.ADMIN_EMAIL || "admin@globalparcelroute.com";
         const password = process.env.ADMIN_PASSWORD || "globaladmin123";
         await sql`INSERT INTO admins (email, password_hash) VALUES (${email}, ${hashPassword(password)})`;
       }

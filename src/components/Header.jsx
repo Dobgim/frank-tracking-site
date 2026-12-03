@@ -3,7 +3,7 @@ import { Fragment, useEffect, useState } from "react";
 
 const TICKER_MESSAGES = [
   { icon: "ship", text: "Real-time cargo tracking across 85+ countries" },
-  { icon: "globe", text: "Global Tropical Cargos – Your trusted freight & cargo partner" },
+  { icon: "globe", text: "Global Parcel Route – Your trusted freight & cargo partner" },
   { icon: "box", text: "Air, Sea & Road Freight Solutions" },
   { icon: "bolt", text: "Express delivery & live GPS tracking now active" },
 ];
@@ -37,7 +37,7 @@ export default function Header() {
               <i className="bi bi-telephone-fill" style={{ color: "var(--green)" }}></i>{" "}
               <a href="tel:+15550100100">+1 (555) 010-0100</a> <span className="divider">|</span>{" "}
               <i className="bi bi-envelope-fill" style={{ color: "var(--green)" }}></i>{" "}
-              <a href="mailto:support@globaltropicalcargos.com">support@globaltropicalcargos.com</a>
+              <a href="mailto:support@globalparcelroute.com">support@globalparcelroute.com</a>
             </div>
             <div className="d-none d-lg-flex align-items-center gap-3">
               <span>
@@ -79,7 +79,7 @@ export default function Header() {
             {" "}
             <img
               src="/assets/logo/logo.svg"
-              alt="Global Tropical Cargos Logo"
+              alt="Global Parcel Route Logo"
               className="logo-img"
               style={{ height: "54px", width: "54px", objectFit: "contain" }}
             />{" "}
