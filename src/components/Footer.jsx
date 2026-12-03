@@ -59,7 +59,7 @@ export default function Footer() {
                 />{" "}
               </Link>
               <div className="footer-brand-name">
-                Global<span>Tropical</span><span style={{ color: "var(--orange)" }}>Cargos</span>
+                Global <span>Parcel</span><span style={{ color: "var(--orange)" }}> Route</span>
               </div>
               <span className="footer-tagline">Global Freight &amp; Cargo Solutions</span>
               <p className="footer-desc">

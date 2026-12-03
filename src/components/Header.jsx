@@ -85,7 +85,8 @@ export default function Header() {
             />{" "}
             <div className="d-flex flex-column text-start">
               <span style={{ fontSize: "1.2rem", fontWeight: 800, color: "#fff", letterSpacing: "0.5px", lineHeight: "1.1" }}>
-                Global<span style={{ color: "var(--green)" }}>Tropical</span><span style={{ color: "var(--orange)" }}>Cargos</span>
+                Global <span style={{ color: "var(--green)" }}>Parcel</span>{" "}
+                <span style={{ color: "var(--orange)" }}>Route</span>
               </span>
               <span style={{ fontSize: "0.64rem", color: "rgba(255,255,255,0.72)", letterSpacing: "1.2px", textTransform: "uppercase", fontWeight: 600 }}>
                 Global Freight &amp; Cargo

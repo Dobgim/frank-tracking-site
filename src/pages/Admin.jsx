@@ -188,8 +188,8 @@ function Login({ onLogin }) {
             style={{ height: "60px", width: "60px", marginBottom: "12px" }}
           />
           <h1 style={{ fontSize: "1.5rem", fontWeight: 800, color: "#061f33", marginBottom: "4px" }}>
-            Global<span style={{ color: "#1abc9c" }}>Tropical</span>
-            <span style={{ color: "#f39c12" }}>Cargos</span>
+            Global <span style={{ color: "#1abc9c" }}>Parcel</span>
+            <span style={{ color: "#f39c12" }}> Route</span>
           </h1>
           <p style={{ color: "#64748b", fontSize: "0.85rem", margin: 0 }}>Admin Management Portal</p>
         </div>
@@ -922,8 +922,8 @@ function Dashboard({ admin, onLogout }) {
         <div className="admin-header-brand">
           <img src="/assets/logo/logo.svg" alt="" style={{ height: "34px", width: "34px" }} />
           <strong>
-            Global<span style={{ color: "#06b6d4" }}>Tropical</span>
-            <span style={{ color: "#f59e0b" }}>Cargos</span>
+            Global <span style={{ color: "#06b6d4" }}>Parcel</span>
+            <span style={{ color: "#f59e0b" }}> Route</span>
           </strong>
 
         </div>
