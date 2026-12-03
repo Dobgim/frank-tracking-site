@@ -1,34 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
-  <defs>
-    <linearGradient id="favBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#061F33"/>
-      <stop offset="100%" stop-color="#0A3D62"/>
-    </linearGradient>
-    <linearGradient id="favTeal" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#2CF5D2"/>
-      <stop offset="100%" stop-color="#1ABC9C"/>
-    </linearGradient>
-    <linearGradient id="favAmber" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFD166"/>
-      <stop offset="100%" stop-color="#F39C12"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="64" height="64" rx="16" fill="url(#favBg)"/>
-
-  <!-- Orbital Flow Ribbon (Teal) -->
-  <path d="M 12 40 C 12 24, 28 12, 46 12 C 55 12, 58 18, 54 24" 
-        stroke="url(#favTeal)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-  
-  <!-- Orbital Flow Ribbon (Amber) -->
-  <path d="M 52 24 C 52 40, 36 52, 18 52 C 9 52, 6 46, 10 40" 
-        stroke="url(#favAmber)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
-
-  <!-- Isometric Prime Cube -->
-  <g transform="translate(32, 32)">
-    <polygon points="0,-12 11,-6 0,0 -11,-6" fill="#FFFFFF"/>
-    <polygon points="-11,-6 0,0 0,12 -11,6" fill="#94A3B8"/>
-    <polygon points="0,0 11,-6 11,6 0,12" fill="#64748B"/>
-    <circle cx="0" cy="0" r="2" fill="#F39C12"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 120 120" fill="none">
+  <title>Global Parcel Route</title>
+  <rect x="4" y="4" width="112" height="112" rx="29" fill="#071F33"/>
+  <circle cx="60" cy="60" r="39" stroke="#1ABC9C" stroke-width="3" opacity=".72"/>
+  <ellipse cx="60" cy="60" rx="16" ry="39" stroke="#1ABC9C" stroke-width="2" opacity=".55"/>
+  <path d="M24 48C45 57 75 57 96 48M24 72C45 63 75 63 96 72" stroke="#1ABC9C" stroke-width="2" opacity=".5"/>
+  <path d="M82 27C89 30 95 36 98 43" stroke="#F39C12" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="m91 42 8 3-1-9" fill="#F39C12"/>
+  <circle cx="26" cy="82" r="3.5" fill="#F39C12"/>
+  <path d="m42 47 18-11 18 11-18 11-18-11Z" fill="#F8FAFC"/>
+  <path d="M42 47v26l18 11V58L42 47Z" fill="#D9E7EF"/>
+  <path d="M78 47v26L60 84V58l18-11Z" fill="#1ABC9C"/>
+  <path d="M60 58v26M42 47l18 11 18-11" stroke="#071F33" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M60 40v10" stroke="#F39C12" stroke-width="2.5" stroke-linecap="round"/>
 </svg>
