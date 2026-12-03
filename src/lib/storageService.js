@@ -32,7 +32,6 @@ export function calculateDistanceKm(a, b) {
 
 const STORAGE_KEY_SHIPMENTS = "plf_shipments_v1";
 const STORAGE_KEY_MESSAGES = "plf_messages_v1";
-const STORAGE_KEY_ADMIN_SESSION = "plf_admin_session_v1";
 
 // Start with an empty shipment list — admin creates real shipments from the dashboard
 const INITIAL_SHIPMENTS = [];
@@ -82,41 +81,6 @@ export function saveLocalMessage(payload) {
   } catch {
     return false;
   }
-}
-
-export function getLocalSession() {
-  try {
-    const raw = localStorage.getItem(STORAGE_KEY_ADMIN_SESSION);
-    if (!raw) return null;
-    const session = JSON.parse(raw);
-    if (session && session.expiresAt > Date.now()) {
-      return { email: session.email };
-    }
-    localStorage.removeItem(STORAGE_KEY_ADMIN_SESSION);
-    return null;
-  } catch {
-    return null;
-  }
-}
-
-export function setLocalSession(email) {
-  try {
-    localStorage.setItem(
-      STORAGE_KEY_ADMIN_SESSION,
-      JSON.stringify({
-        email,
-        expiresAt: Date.now() + 8 * 3600000,
-      }),
-    );
-  } catch (err) {
-    console.warn("Session storage error:", err);
-  }
-}
-
-export function clearLocalSession() {
-  try {
-    localStorage.removeItem(STORAGE_KEY_ADMIN_SESSION);
-  } catch {}
 }
 
 export function findLocalShipmentByCode(code) {

@@ -2,13 +2,10 @@ import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import {
   CITIES,
-  clearLocalSession,
   createLocalShipment,
   deleteLocalShipment,
   getLocalMessages,
-  getLocalSession,
   getLocalShipments,
-  setLocalSession,
   updateLocalShipment,
 } from "../lib/storageService";
 
@@ -78,12 +75,6 @@ const getInitialForm = () => ({
   speedKmh: 900,
   description: "",
 });
-
-// ─── Offline Credentials Fallback ─────────────────────────────────────────────
-const ADMIN_CREDENTIALS = {
-  "admin@globalparcelroute.com": "globaladmin123",
-  "admin@demofreight.test": "globaladmin123",
-};
 
 const TOKEN_KEY = "gtc_admin_bearer_token";
 
@@ -164,17 +155,11 @@ function Login({ onLogin }) {
       return;
     }
 
-    const trimmedEmail = email.trim().toLowerCase();
-    const expectedPwd = ADMIN_CREDENTIALS[trimmedEmail];
-    if (expectedPwd && password === expectedPwd) {
-      const session = { email: trimmedEmail };
-      setLocalSession(trimmedEmail);
-      onLogin(session);
-      setLoading(false);
-      return;
-    }
-
-    setError(result.error || "Incorrect email or password.");
+    setError(
+      result.offline
+        ? "Admin sign-in service is unavailable. Check your connection and try again."
+        : result.error || "Incorrect email or password.",
+    );
     setLoading(false);
   };
 
@@ -893,7 +878,6 @@ function Dashboard({ admin, onLogout }) {
 
   const logout = async () => {
     await tryApi("/logout", { method: "POST" }).catch(() => {});
-    clearLocalSession();
     setAdminToken("");
     onLogout();
   };
@@ -1173,7 +1157,6 @@ export default function Admin() {
   const [admin, setAdmin] = useState(undefined);
 
   const logout = useCallback(() => {
-    clearLocalSession();
     setAdminToken("");
     setAdmin(null);
   }, []);
@@ -1186,8 +1169,7 @@ export default function Admin() {
         setAdmin(result.data);
         return;
       }
-      const localSession = getLocalSession();
-      setAdmin(localSession || null);
+      setAdmin(null);
     });
   }, []);
 

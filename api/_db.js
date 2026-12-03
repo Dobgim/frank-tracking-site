@@ -91,12 +91,19 @@ export async function ensureSchema(sql) {
         )
       `;
 
-      // Seed default admin if no admins exist
-      const admins = await sql`SELECT COUNT(*) as cnt FROM admins`;
-      if (Number(admins[0].cnt) === 0) {
-        const email = process.env.ADMIN_EMAIL || "admin@globalparcelroute.com";
-        const password = process.env.ADMIN_PASSWORD || "globaladmin123";
-        await sql`INSERT INTO admins (email, password_hash) VALUES (${email}, ${hashPassword(password)})`;
+      const email = (process.env.ADMIN_EMAIL || "admin@globalparcelroute.com").trim().toLowerCase();
+      const password = process.env.ADMIN_PASSWORD || "globaladmin123";
+      if (process.env.ADMIN_EMAIL && process.env.ADMIN_PASSWORD) {
+        await sql`
+          INSERT INTO admins (email, password_hash)
+          VALUES (${email}, ${hashPassword(password)})
+          ON CONFLICT (email) DO UPDATE SET password_hash = EXCLUDED.password_hash
+        `;
+      } else {
+        const admins = await sql`SELECT COUNT(*) as cnt FROM admins`;
+        if (Number(admins[0].cnt) === 0) {
+          await sql`INSERT INTO admins (email, password_hash) VALUES (${email}, ${hashPassword(password)})`;
+        }
       }
 
       schemaEnsured = true;
